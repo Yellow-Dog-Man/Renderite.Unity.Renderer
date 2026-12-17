@@ -133,6 +133,9 @@ To give you some idea on what we'd be likely willing to accept, here are some th
 > [!IMPORTANT]
 > Keep in mind that this list is not exhaustive! If you want to contribute something not on this list - please ask!
 
+### Generative AI contribution policy
+Any contributions to this and other `Yellow-Dog-Man` public repositories must follow our code contribution policy. Please read the policy here before contributing: https://policies.resonite.com/CodeContributorAI_Policy
+
 # Can someone just make their own Resonite with this?
 No, this is not possible. Most of our engine logic is in FrooxEngine that exists outside of this repo. The renderer part is just a component that gets sent the final data for rendering output.
 
