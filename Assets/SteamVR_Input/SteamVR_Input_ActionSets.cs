@@ -12,29 +12,31 @@ namespace Valve.VR
 {
     using System;
     using UnityEngine;
-    
-    
+
+
     public partial class SteamVR_Actions
     {
-        
+
         private static SteamVR_Input_ActionSet_Generic p_Generic;
-        
+
         private static SteamVR_Input_ActionSet_Vive p_Vive;
-        
+
         private static SteamVR_Input_ActionSet_OculusTouch p_OculusTouch;
-        
+
         private static SteamVR_Input_ActionSet_WindowsMR p_WindowsMR;
-        
+
         private static SteamVR_Input_ActionSet_Knuckles p_Knuckles;
-        
+
         private static SteamVR_Input_ActionSet_Cosmos p_Cosmos;
-        
+
         private static SteamVR_Input_ActionSet_PicoNeo p_PicoNeo;
-        
+
         private static SteamVR_Input_ActionSet_HPReverb p_HPReverb;
-        
+
         private static SteamVR_Input_ActionSet_Frame p_Frame;
-        
+
+        private static SteamVR_Input_ActionSet_Focus3 p_Focus3;
+
         public static SteamVR_Input_ActionSet_Generic Generic
         {
             get
@@ -42,7 +44,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_Generic.GetCopy<SteamVR_Input_ActionSet_Generic>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_Vive Vive
         {
             get
@@ -50,7 +52,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_Vive.GetCopy<SteamVR_Input_ActionSet_Vive>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_OculusTouch OculusTouch
         {
             get
@@ -58,7 +60,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_OculusTouch.GetCopy<SteamVR_Input_ActionSet_OculusTouch>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_WindowsMR WindowsMR
         {
             get
@@ -66,7 +68,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_WindowsMR.GetCopy<SteamVR_Input_ActionSet_WindowsMR>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_Knuckles Knuckles
         {
             get
@@ -74,7 +76,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_Knuckles.GetCopy<SteamVR_Input_ActionSet_Knuckles>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_Cosmos Cosmos
         {
             get
@@ -82,7 +84,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_Cosmos.GetCopy<SteamVR_Input_ActionSet_Cosmos>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_PicoNeo PicoNeo
         {
             get
@@ -90,7 +92,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_PicoNeo.GetCopy<SteamVR_Input_ActionSet_PicoNeo>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_HPReverb HPReverb
         {
             get
@@ -98,7 +100,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_HPReverb.GetCopy<SteamVR_Input_ActionSet_HPReverb>();
             }
         }
-        
+
         public static SteamVR_Input_ActionSet_Frame Frame
         {
             get
@@ -106,7 +108,15 @@ namespace Valve.VR
                 return SteamVR_Actions.p_Frame.GetCopy<SteamVR_Input_ActionSet_Frame>();
             }
         }
-        
+
+        public static SteamVR_Input_ActionSet_Focus3 Focus3
+        {
+            get
+            {
+                return SteamVR_Actions.p_Focus3.GetCopy<SteamVR_Input_ActionSet_Focus3>();
+            }
+        }
+
         private static void StartPreInitActionSets()
         {
             SteamVR_Actions.p_Generic = ((SteamVR_Input_ActionSet_Generic)(SteamVR_ActionSet.Create<SteamVR_Input_ActionSet_Generic>("/actions/Generic")));
@@ -118,6 +128,7 @@ namespace Valve.VR
             SteamVR_Actions.p_PicoNeo = ((SteamVR_Input_ActionSet_PicoNeo)(SteamVR_ActionSet.Create<SteamVR_Input_ActionSet_PicoNeo>("/actions/PicoNeo")));
             SteamVR_Actions.p_HPReverb = ((SteamVR_Input_ActionSet_HPReverb)(SteamVR_ActionSet.Create<SteamVR_Input_ActionSet_HPReverb>("/actions/HPReverb")));
             SteamVR_Actions.p_Frame = ((SteamVR_Input_ActionSet_Frame)(SteamVR_ActionSet.Create<SteamVR_Input_ActionSet_Frame>("/actions/Frame")));
+            SteamVR_Actions.p_Focus3 = ((SteamVR_Input_ActionSet_Focus3)(SteamVR_ActionSet.Create<SteamVR_Input_ActionSet_Focus3>("/actions/Focus3")));
             Valve.VR.SteamVR_Input.actionSets = new Valve.VR.SteamVR_ActionSet[] {
                     SteamVR_Actions.Generic,
                     SteamVR_Actions.Vive,
@@ -127,7 +138,8 @@ namespace Valve.VR
                     SteamVR_Actions.Cosmos,
                     SteamVR_Actions.PicoNeo,
                     SteamVR_Actions.HPReverb,
-                    SteamVR_Actions.Frame};
+                    SteamVR_Actions.Frame,
+                    SteamVR_Actions.Focus3};
         }
     }
 }

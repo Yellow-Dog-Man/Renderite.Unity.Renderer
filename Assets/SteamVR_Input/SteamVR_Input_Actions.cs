@@ -12,307 +12,341 @@ namespace Valve.VR
 {
     using System;
     using UnityEngine;
-    
-    
+
+
     public partial class SteamVR_Actions
     {
-        
+
         private static SteamVR_Action_Pose p_generic_Pose;
-        
+
         private static SteamVR_Action_Single p_generic_Strength;
-        
+
         private static SteamVR_Action_Vector2 p_generic_Axis;
-        
+
         private static SteamVR_Action_Boolean p_generic_TouchingStrength;
-        
+
         private static SteamVR_Action_Boolean p_generic_TouchingAxis;
-        
+
         private static SteamVR_Action_Boolean p_generic_ActionPrimary;
-        
+
         private static SteamVR_Action_Boolean p_generic_ActionSecondary;
-        
+
         private static SteamVR_Action_Boolean p_generic_ActionGrab;
-        
+
         private static SteamVR_Action_Boolean p_generic_ActionMenu;
-        
+
         private static SteamVR_Action_Skeleton p_generic_LeftHand;
-        
+
         private static SteamVR_Action_Skeleton p_generic_RightHand;
-        
+
         private static SteamVR_Action_Boolean p_generic_UserPresent;
-        
+
         private static SteamVR_Action_Vibration p_generic_Haptic;
-        
+
         private static SteamVR_Action_Boolean p_vive_trigger_hair;
-        
+
         private static SteamVR_Action_Boolean p_vive_trigger_click;
-        
+
         private static SteamVR_Action_Single p_vive_trigger;
-        
+
         private static SteamVR_Action_Boolean p_vive_touchpad_touch;
-        
+
         private static SteamVR_Action_Boolean p_vive_touchpad_click;
-        
+
         private static SteamVR_Action_Vector2 p_vive_touchpad;
-        
+
         private static SteamVR_Action_Boolean p_vive_grip;
-        
+
         private static SteamVR_Action_Boolean p_vive_app;
-        
+
         private static SteamVR_Action_Pose p_vive_pose;
-        
+
         private static SteamVR_Action_Skeleton p_vive_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_vive_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_vive_haptic;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_start;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_button_YB;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_button_XA;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_button_YB_touch;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_button_XA_touch;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_thumbrest_touch;
-        
+
         private static SteamVR_Action_Single p_oculusTouch_grip;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_grip_click;
-        
+
         private static SteamVR_Action_Vector2 p_oculusTouch_joystick;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_joystick_touch;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_joystick_click;
-        
+
         private static SteamVR_Action_Single p_oculusTouch_trigger;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_trigger_touch;
-        
+
         private static SteamVR_Action_Boolean p_oculusTouch_trigger_click;
-        
+
         private static SteamVR_Action_Pose p_oculusTouch_pose;
-        
+
         private static SteamVR_Action_Skeleton p_oculusTouch_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_oculusTouch_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_oculusTouch_haptic;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_grip;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_app;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_trigger_hair;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_trigger_click;
-        
+
         private static SteamVR_Action_Single p_windowsMR_trigger;
-        
+
         private static SteamVR_Action_Vector2 p_windowsMR_touchpad;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_touchpad_touch;
-        
+
         private static SteamVR_Action_Boolean p_windowsMR_touchpad_click;
-        
+
         private static SteamVR_Action_Vector2 p_windowsMR_joystick;
-        
+
         private static SteamVR_Action_Pose p_windowsMR_pose;
-        
+
         private static SteamVR_Action_Skeleton p_windowsMR_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_windowsMR_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_windowsMR_haptic;
-        
+
         private static SteamVR_Action_Single p_knuckles_grip;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_grip_touch;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_button_A;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_button_B;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_button_A_touch;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_button_B_touch;
-        
+
         private static SteamVR_Action_Single p_knuckles_trigger;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_trigger_touch;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_trigger_click;
-        
+
         private static SteamVR_Action_Vector2 p_knuckles_joystick;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_joystick_touch;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_joystick_click;
-        
+
         private static SteamVR_Action_Vector2 p_knuckles_touchpad;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_touchpad_touch;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_touchpad_press;
-        
+
         private static SteamVR_Action_Pose p_knuckles_pose;
-        
+
         private static SteamVR_Action_Boolean p_knuckles_grip_click;
-        
+
         private static SteamVR_Action_Single p_knuckles_touchpad_force;
-        
+
         private static SteamVR_Action_Skeleton p_knuckles_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_knuckles_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_knuckles_haptic;
-        
+
         private static SteamVR_Action_Vector2 p_cosmos_joystick;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_joystick_touch;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_joystick_click;
-        
+
         private static SteamVR_Action_Single p_cosmos_trigger;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_trigger_touch;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_trigger_click;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_grip_click;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_menu;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_buttonAX;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_buttonBY;
-        
+
         private static SteamVR_Action_Boolean p_cosmos_bumper;
-        
+
         private static SteamVR_Action_Skeleton p_cosmos_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_cosmos_right_hand;
-        
+
         private static SteamVR_Action_Pose p_cosmos_pose;
-        
+
         private static SteamVR_Action_Vibration p_cosmos_haptic;
-        
+
         private static SteamVR_Action_Vector2 p_picoNeo_thumbstick;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_thumbstick_touch;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_thumbstick_click;
-        
+
         private static SteamVR_Action_Single p_picoNeo_trigger;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_trigger_click;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_grip_click;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_app;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_system;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_buttonYB;
-        
+
         private static SteamVR_Action_Boolean p_picoNeo_buttonXA;
-        
+
         private static SteamVR_Action_Skeleton p_picoNeo_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_picoNeo_right_hand;
-        
+
         private static SteamVR_Action_Pose p_picoNeo_pose;
-        
+
         private static SteamVR_Action_Vibration p_picoNeo_haptic;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_appmenu;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_button_YB;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_button_XA;
-        
+
         private static SteamVR_Action_Single p_hPReverb_grip;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_grip_click;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_grip_touch;
-        
+
         private static SteamVR_Action_Vector2 p_hPReverb_joystick;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_joystick_click;
-        
+
         private static SteamVR_Action_Single p_hPReverb_trigger;
-        
+
         private static SteamVR_Action_Boolean p_hPReverb_trigger_click;
-        
+
         private static SteamVR_Action_Pose p_hPReverb_pose;
-        
+
         private static SteamVR_Action_Skeleton p_hPReverb_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_hPReverb_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_hPReverb_haptic;
-        
+
         private static SteamVR_Action_Single p_frame_grip;
-        
+
         private static SteamVR_Action_Boolean p_frame_grip_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_grip_click;
-        
+
         private static SteamVR_Action_Single p_frame_trigger;
-        
+
         private static SteamVR_Action_Boolean p_frame_trigger_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_trigger_click;
-        
+
         private static SteamVR_Action_Vector2 p_frame_thumbstick;
-        
+
         private static SteamVR_Action_Boolean p_frame_thumbstick_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_thumbstick_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_a_down_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_a_down_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_b_right_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_b_right_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_x_left_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_x_left_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_y_up_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_button_y_up_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_view_menu_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_view_menu_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_system_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_system_click;
-        
+
         private static SteamVR_Action_Boolean p_frame_bumper_touch;
-        
+
         private static SteamVR_Action_Boolean p_frame_bumper_click;
-        
+
         private static SteamVR_Action_Pose p_frame_pose;
-        
+
         private static SteamVR_Action_Single p_frame_touchpad_force;
-        
+
         private static SteamVR_Action_Skeleton p_frame_left_hand;
-        
+
         private static SteamVR_Action_Skeleton p_frame_right_hand;
-        
+
         private static SteamVR_Action_Vibration p_frame_haptic;
-        
+
+        private static SteamVR_Action_Vector2 p_focus3_joystick;
+
+        private static SteamVR_Action_Boolean p_focus3_joystick_touch;
+
+        private static SteamVR_Action_Boolean p_focus3_joystick_click;
+
+        private static SteamVR_Action_Single p_focus3_trigger;
+
+        private static SteamVR_Action_Boolean p_focus3_trigger_touch;
+
+        private static SteamVR_Action_Boolean p_focus3_trigger_click;
+
+        private static SteamVR_Action_Single p_focus3_grip;
+
+        private static SteamVR_Action_Boolean p_focus3_grip_touch;
+
+        private static SteamVR_Action_Boolean p_focus3_grip_click;
+
+        private static SteamVR_Action_Boolean p_focus3_button_XA;
+
+        private static SteamVR_Action_Boolean p_focus3_button_YB;
+
+        private static SteamVR_Action_Boolean p_focus3_menu;
+
+        private static SteamVR_Action_Boolean p_focus3_thumbrest_touch;
+
+        private static SteamVR_Action_Skeleton p_focus3_left_hand;
+
+        private static SteamVR_Action_Skeleton p_focus3_right_hand;
+
+        private static SteamVR_Action_Pose p_focus3_pose;
+
+        private static SteamVR_Action_Vibration p_focus3_haptic;
+
         public static SteamVR_Action_Pose generic_Pose
         {
             get
@@ -320,7 +354,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_Pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Single generic_Strength
         {
             get
@@ -328,7 +362,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_Strength.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 generic_Axis
         {
             get
@@ -336,7 +370,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_Axis.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_TouchingStrength
         {
             get
@@ -344,7 +378,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_TouchingStrength.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_TouchingAxis
         {
             get
@@ -352,7 +386,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_TouchingAxis.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_ActionPrimary
         {
             get
@@ -360,7 +394,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_ActionPrimary.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_ActionSecondary
         {
             get
@@ -368,7 +402,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_ActionSecondary.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_ActionGrab
         {
             get
@@ -376,7 +410,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_ActionGrab.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_ActionMenu
         {
             get
@@ -384,7 +418,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_ActionMenu.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton generic_LeftHand
         {
             get
@@ -392,7 +426,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_LeftHand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton generic_RightHand
         {
             get
@@ -400,7 +434,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_RightHand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean generic_UserPresent
         {
             get
@@ -408,7 +442,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_UserPresent.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration generic_Haptic
         {
             get
@@ -416,7 +450,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_generic_Haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_trigger_hair
         {
             get
@@ -424,7 +458,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_trigger_hair.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_trigger_click
         {
             get
@@ -432,7 +466,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single vive_trigger
         {
             get
@@ -440,7 +474,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_touchpad_touch
         {
             get
@@ -448,7 +482,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_touchpad_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_touchpad_click
         {
             get
@@ -456,7 +490,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_touchpad_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 vive_touchpad
         {
             get
@@ -464,7 +498,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_touchpad.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_grip
         {
             get
@@ -472,7 +506,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_grip.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean vive_app
         {
             get
@@ -480,7 +514,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_app.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Pose vive_pose
         {
             get
@@ -488,7 +522,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton vive_left_hand
         {
             get
@@ -496,7 +530,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton vive_right_hand
         {
             get
@@ -504,7 +538,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration vive_haptic
         {
             get
@@ -512,7 +546,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_vive_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_start
         {
             get
@@ -520,7 +554,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_start.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_button_YB
         {
             get
@@ -528,7 +562,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_button_YB.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_button_XA
         {
             get
@@ -536,7 +570,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_button_XA.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_button_YB_touch
         {
             get
@@ -544,7 +578,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_button_YB_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_button_XA_touch
         {
             get
@@ -552,7 +586,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_button_XA_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_thumbrest_touch
         {
             get
@@ -560,7 +594,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_thumbrest_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single oculusTouch_grip
         {
             get
@@ -568,7 +602,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_grip.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_grip_click
         {
             get
@@ -576,7 +610,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 oculusTouch_joystick
         {
             get
@@ -584,7 +618,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_joystick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_joystick_touch
         {
             get
@@ -592,7 +626,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_joystick_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_joystick_click
         {
             get
@@ -600,7 +634,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_joystick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single oculusTouch_trigger
         {
             get
@@ -608,7 +642,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_trigger_touch
         {
             get
@@ -616,7 +650,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_trigger_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean oculusTouch_trigger_click
         {
             get
@@ -624,7 +658,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Pose oculusTouch_pose
         {
             get
@@ -632,7 +666,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton oculusTouch_left_hand
         {
             get
@@ -640,7 +674,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton oculusTouch_right_hand
         {
             get
@@ -648,7 +682,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration oculusTouch_haptic
         {
             get
@@ -656,7 +690,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_oculusTouch_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_grip
         {
             get
@@ -664,7 +698,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_grip.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_app
         {
             get
@@ -672,7 +706,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_app.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_trigger_hair
         {
             get
@@ -680,7 +714,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_trigger_hair.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_trigger_click
         {
             get
@@ -688,7 +722,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single windowsMR_trigger
         {
             get
@@ -696,7 +730,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 windowsMR_touchpad
         {
             get
@@ -704,7 +738,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_touchpad.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_touchpad_touch
         {
             get
@@ -712,7 +746,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_touchpad_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean windowsMR_touchpad_click
         {
             get
@@ -720,7 +754,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_touchpad_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 windowsMR_joystick
         {
             get
@@ -728,7 +762,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_joystick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Pose windowsMR_pose
         {
             get
@@ -736,7 +770,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton windowsMR_left_hand
         {
             get
@@ -744,7 +778,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton windowsMR_right_hand
         {
             get
@@ -752,7 +786,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration windowsMR_haptic
         {
             get
@@ -760,7 +794,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_windowsMR_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Single knuckles_grip
         {
             get
@@ -768,7 +802,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_grip.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_grip_touch
         {
             get
@@ -776,7 +810,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_grip_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_button_A
         {
             get
@@ -784,7 +818,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_button_A.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_button_B
         {
             get
@@ -792,7 +826,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_button_B.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_button_A_touch
         {
             get
@@ -800,7 +834,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_button_A_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_button_B_touch
         {
             get
@@ -808,7 +842,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_button_B_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single knuckles_trigger
         {
             get
@@ -816,7 +850,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_trigger_touch
         {
             get
@@ -824,7 +858,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_trigger_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_trigger_click
         {
             get
@@ -832,7 +866,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 knuckles_joystick
         {
             get
@@ -840,7 +874,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_joystick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_joystick_touch
         {
             get
@@ -848,7 +882,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_joystick_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_joystick_click
         {
             get
@@ -856,7 +890,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_joystick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 knuckles_touchpad
         {
             get
@@ -864,7 +898,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_touchpad.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_touchpad_touch
         {
             get
@@ -872,7 +906,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_touchpad_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_touchpad_press
         {
             get
@@ -880,7 +914,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_touchpad_press.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Pose knuckles_pose
         {
             get
@@ -888,7 +922,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean knuckles_grip_click
         {
             get
@@ -896,7 +930,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single knuckles_touchpad_force
         {
             get
@@ -904,7 +938,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_touchpad_force.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton knuckles_left_hand
         {
             get
@@ -912,7 +946,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton knuckles_right_hand
         {
             get
@@ -920,7 +954,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration knuckles_haptic
         {
             get
@@ -928,7 +962,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_knuckles_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 cosmos_joystick
         {
             get
@@ -936,7 +970,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_joystick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_joystick_touch
         {
             get
@@ -944,7 +978,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_joystick_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_joystick_click
         {
             get
@@ -952,7 +986,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_joystick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single cosmos_trigger
         {
             get
@@ -960,7 +994,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_trigger_touch
         {
             get
@@ -968,7 +1002,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_trigger_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_trigger_click
         {
             get
@@ -976,7 +1010,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_grip_click
         {
             get
@@ -984,7 +1018,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_menu
         {
             get
@@ -992,7 +1026,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_menu.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_buttonAX
         {
             get
@@ -1000,7 +1034,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_buttonAX.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_buttonBY
         {
             get
@@ -1008,7 +1042,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_buttonBY.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean cosmos_bumper
         {
             get
@@ -1016,7 +1050,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_bumper.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton cosmos_left_hand
         {
             get
@@ -1024,7 +1058,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton cosmos_right_hand
         {
             get
@@ -1032,7 +1066,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Pose cosmos_pose
         {
             get
@@ -1040,7 +1074,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration cosmos_haptic
         {
             get
@@ -1048,7 +1082,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_cosmos_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 picoNeo_thumbstick
         {
             get
@@ -1056,7 +1090,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_thumbstick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_thumbstick_touch
         {
             get
@@ -1064,7 +1098,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_thumbstick_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_thumbstick_click
         {
             get
@@ -1072,7 +1106,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_thumbstick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single picoNeo_trigger
         {
             get
@@ -1080,7 +1114,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_trigger_click
         {
             get
@@ -1088,7 +1122,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_grip_click
         {
             get
@@ -1096,7 +1130,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_app
         {
             get
@@ -1104,7 +1138,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_app.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_system
         {
             get
@@ -1112,7 +1146,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_system.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_buttonYB
         {
             get
@@ -1120,7 +1154,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_buttonYB.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean picoNeo_buttonXA
         {
             get
@@ -1128,7 +1162,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_buttonXA.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton picoNeo_left_hand
         {
             get
@@ -1136,7 +1170,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton picoNeo_right_hand
         {
             get
@@ -1144,7 +1178,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Pose picoNeo_pose
         {
             get
@@ -1152,7 +1186,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration picoNeo_haptic
         {
             get
@@ -1160,7 +1194,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_picoNeo_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_appmenu
         {
             get
@@ -1168,7 +1202,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_appmenu.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_button_YB
         {
             get
@@ -1176,7 +1210,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_button_YB.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_button_XA
         {
             get
@@ -1184,7 +1218,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_button_XA.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single hPReverb_grip
         {
             get
@@ -1192,7 +1226,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_grip.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_grip_click
         {
             get
@@ -1200,7 +1234,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_grip_touch
         {
             get
@@ -1208,7 +1242,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_grip_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 hPReverb_joystick
         {
             get
@@ -1216,7 +1250,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_joystick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_joystick_click
         {
             get
@@ -1224,7 +1258,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_joystick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single hPReverb_trigger
         {
             get
@@ -1232,7 +1266,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean hPReverb_trigger_click
         {
             get
@@ -1240,7 +1274,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Pose hPReverb_pose
         {
             get
@@ -1248,7 +1282,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton hPReverb_left_hand
         {
             get
@@ -1256,7 +1290,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton hPReverb_right_hand
         {
             get
@@ -1264,7 +1298,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration hPReverb_haptic
         {
             get
@@ -1272,7 +1306,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_hPReverb_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
         public static SteamVR_Action_Single frame_grip
         {
             get
@@ -1280,7 +1314,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_grip.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_grip_touch
         {
             get
@@ -1288,7 +1322,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_grip_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_grip_click
         {
             get
@@ -1296,7 +1330,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_grip_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Single frame_trigger
         {
             get
@@ -1304,7 +1338,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_trigger.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_trigger_touch
         {
             get
@@ -1312,7 +1346,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_trigger_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_trigger_click
         {
             get
@@ -1320,7 +1354,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_trigger_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Vector2 frame_thumbstick
         {
             get
@@ -1328,7 +1362,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_thumbstick.GetCopy<SteamVR_Action_Vector2>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_thumbstick_touch
         {
             get
@@ -1336,7 +1370,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_thumbstick_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_thumbstick_click
         {
             get
@@ -1344,7 +1378,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_thumbstick_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_a_down_touch
         {
             get
@@ -1352,7 +1386,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_a_down_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_a_down_click
         {
             get
@@ -1360,7 +1394,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_a_down_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_b_right_touch
         {
             get
@@ -1368,7 +1402,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_b_right_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_b_right_click
         {
             get
@@ -1376,7 +1410,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_b_right_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_x_left_touch
         {
             get
@@ -1384,7 +1418,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_x_left_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_x_left_click
         {
             get
@@ -1392,7 +1426,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_x_left_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_y_up_touch
         {
             get
@@ -1400,7 +1434,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_y_up_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_button_y_up_click
         {
             get
@@ -1408,7 +1442,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_button_y_up_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_view_menu_touch
         {
             get
@@ -1416,7 +1450,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_view_menu_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_view_menu_click
         {
             get
@@ -1424,7 +1458,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_view_menu_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_system_touch
         {
             get
@@ -1432,7 +1466,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_system_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_system_click
         {
             get
@@ -1440,7 +1474,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_system_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_bumper_touch
         {
             get
@@ -1448,7 +1482,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_bumper_touch.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Boolean frame_bumper_click
         {
             get
@@ -1456,7 +1490,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_bumper_click.GetCopy<SteamVR_Action_Boolean>();
             }
         }
-        
+
         public static SteamVR_Action_Pose frame_pose
         {
             get
@@ -1464,7 +1498,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_pose.GetCopy<SteamVR_Action_Pose>();
             }
         }
-        
+
         public static SteamVR_Action_Single frame_touchpad_force
         {
             get
@@ -1472,7 +1506,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_touchpad_force.GetCopy<SteamVR_Action_Single>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton frame_left_hand
         {
             get
@@ -1480,7 +1514,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_left_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Skeleton frame_right_hand
         {
             get
@@ -1488,7 +1522,7 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_right_hand.GetCopy<SteamVR_Action_Skeleton>();
             }
         }
-        
+
         public static SteamVR_Action_Vibration frame_haptic
         {
             get
@@ -1496,7 +1530,143 @@ namespace Valve.VR
                 return SteamVR_Actions.p_frame_haptic.GetCopy<SteamVR_Action_Vibration>();
             }
         }
-        
+
+        public static SteamVR_Action_Vector2 focus3_joystick
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_joystick.GetCopy<SteamVR_Action_Vector2>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_joystick_touch
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_joystick_touch.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_joystick_click
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_joystick_click.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Single focus3_trigger
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_trigger.GetCopy<SteamVR_Action_Single>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_trigger_touch
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_trigger_touch.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_trigger_click
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_trigger_click.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Single focus3_grip
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_grip.GetCopy<SteamVR_Action_Single>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_grip_touch
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_grip_touch.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_grip_click
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_grip_click.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_button_XA
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_button_XA.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_button_YB
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_button_YB.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_menu
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_menu.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Boolean focus3_thumbrest_touch
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_thumbrest_touch.GetCopy<SteamVR_Action_Boolean>();
+            }
+        }
+
+        public static SteamVR_Action_Skeleton focus3_left_hand
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_left_hand.GetCopy<SteamVR_Action_Skeleton>();
+            }
+        }
+
+        public static SteamVR_Action_Skeleton focus3_right_hand
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_right_hand.GetCopy<SteamVR_Action_Skeleton>();
+            }
+        }
+
+        public static SteamVR_Action_Pose focus3_pose
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_pose.GetCopy<SteamVR_Action_Pose>();
+            }
+        }
+
+        public static SteamVR_Action_Vibration focus3_haptic
+        {
+            get
+            {
+                return SteamVR_Actions.p_focus3_haptic.GetCopy<SteamVR_Action_Vibration>();
+            }
+        }
+
         private static void InitializeActionArrays()
         {
             Valve.VR.SteamVR_Input.actions = new Valve.VR.SteamVR_Action[] {
@@ -1647,7 +1817,24 @@ namespace Valve.VR
                     SteamVR_Actions.frame_touchpad_force,
                     SteamVR_Actions.frame_left_hand,
                     SteamVR_Actions.frame_right_hand,
-                    SteamVR_Actions.frame_haptic};
+                    SteamVR_Actions.frame_haptic,
+                    SteamVR_Actions.focus3_joystick,
+                    SteamVR_Actions.focus3_joystick_touch,
+                    SteamVR_Actions.focus3_joystick_click,
+                    SteamVR_Actions.focus3_trigger,
+                    SteamVR_Actions.focus3_trigger_touch,
+                    SteamVR_Actions.focus3_trigger_click,
+                    SteamVR_Actions.focus3_grip,
+                    SteamVR_Actions.focus3_grip_touch,
+                    SteamVR_Actions.focus3_grip_click,
+                    SteamVR_Actions.focus3_button_XA,
+                    SteamVR_Actions.focus3_button_YB,
+                    SteamVR_Actions.focus3_menu,
+                    SteamVR_Actions.focus3_thumbrest_touch,
+                    SteamVR_Actions.focus3_left_hand,
+                    SteamVR_Actions.focus3_right_hand,
+                    SteamVR_Actions.focus3_pose,
+                    SteamVR_Actions.focus3_haptic};
             Valve.VR.SteamVR_Input.actionsIn = new Valve.VR.ISteamVR_Action_In[] {
                     SteamVR_Actions.generic_Pose,
                     SteamVR_Actions.generic_Strength,
@@ -1787,7 +1974,23 @@ namespace Valve.VR
                     SteamVR_Actions.frame_pose,
                     SteamVR_Actions.frame_touchpad_force,
                     SteamVR_Actions.frame_left_hand,
-                    SteamVR_Actions.frame_right_hand};
+                    SteamVR_Actions.frame_right_hand,
+                    SteamVR_Actions.focus3_joystick,
+                    SteamVR_Actions.focus3_joystick_touch,
+                    SteamVR_Actions.focus3_joystick_click,
+                    SteamVR_Actions.focus3_trigger,
+                    SteamVR_Actions.focus3_trigger_touch,
+                    SteamVR_Actions.focus3_trigger_click,
+                    SteamVR_Actions.focus3_grip,
+                    SteamVR_Actions.focus3_grip_touch,
+                    SteamVR_Actions.focus3_grip_click,
+                    SteamVR_Actions.focus3_button_XA,
+                    SteamVR_Actions.focus3_button_YB,
+                    SteamVR_Actions.focus3_menu,
+                    SteamVR_Actions.focus3_thumbrest_touch,
+                    SteamVR_Actions.focus3_left_hand,
+                    SteamVR_Actions.focus3_right_hand,
+                    SteamVR_Actions.focus3_pose};
             Valve.VR.SteamVR_Input.actionsOut = new Valve.VR.ISteamVR_Action_Out[] {
                     SteamVR_Actions.generic_Haptic,
                     SteamVR_Actions.vive_haptic,
@@ -1797,7 +2000,8 @@ namespace Valve.VR
                     SteamVR_Actions.cosmos_haptic,
                     SteamVR_Actions.picoNeo_haptic,
                     SteamVR_Actions.hPReverb_haptic,
-                    SteamVR_Actions.frame_haptic};
+                    SteamVR_Actions.frame_haptic,
+                    SteamVR_Actions.focus3_haptic};
             Valve.VR.SteamVR_Input.actionsVibration = new Valve.VR.SteamVR_Action_Vibration[] {
                     SteamVR_Actions.generic_Haptic,
                     SteamVR_Actions.vive_haptic,
@@ -1807,7 +2011,8 @@ namespace Valve.VR
                     SteamVR_Actions.cosmos_haptic,
                     SteamVR_Actions.picoNeo_haptic,
                     SteamVR_Actions.hPReverb_haptic,
-                    SteamVR_Actions.frame_haptic};
+                    SteamVR_Actions.frame_haptic,
+                    SteamVR_Actions.focus3_haptic};
             Valve.VR.SteamVR_Input.actionsPose = new Valve.VR.SteamVR_Action_Pose[] {
                     SteamVR_Actions.generic_Pose,
                     SteamVR_Actions.vive_pose,
@@ -1817,7 +2022,8 @@ namespace Valve.VR
                     SteamVR_Actions.cosmos_pose,
                     SteamVR_Actions.picoNeo_pose,
                     SteamVR_Actions.hPReverb_pose,
-                    SteamVR_Actions.frame_pose};
+                    SteamVR_Actions.frame_pose,
+                    SteamVR_Actions.focus3_pose};
             Valve.VR.SteamVR_Input.actionsBoolean = new Valve.VR.SteamVR_Action_Boolean[] {
                     SteamVR_Actions.generic_TouchingStrength,
                     SteamVR_Actions.generic_TouchingAxis,
@@ -1904,7 +2110,17 @@ namespace Valve.VR
                     SteamVR_Actions.frame_system_touch,
                     SteamVR_Actions.frame_system_click,
                     SteamVR_Actions.frame_bumper_touch,
-                    SteamVR_Actions.frame_bumper_click};
+                    SteamVR_Actions.frame_bumper_click,
+                    SteamVR_Actions.focus3_joystick_touch,
+                    SteamVR_Actions.focus3_joystick_click,
+                    SteamVR_Actions.focus3_trigger_touch,
+                    SteamVR_Actions.focus3_trigger_click,
+                    SteamVR_Actions.focus3_grip_touch,
+                    SteamVR_Actions.focus3_grip_click,
+                    SteamVR_Actions.focus3_button_XA,
+                    SteamVR_Actions.focus3_button_YB,
+                    SteamVR_Actions.focus3_menu,
+                    SteamVR_Actions.focus3_thumbrest_touch};
             Valve.VR.SteamVR_Input.actionsSingle = new Valve.VR.SteamVR_Action_Single[] {
                     SteamVR_Actions.generic_Strength,
                     SteamVR_Actions.vive_trigger,
@@ -1920,7 +2136,9 @@ namespace Valve.VR
                     SteamVR_Actions.hPReverb_trigger,
                     SteamVR_Actions.frame_grip,
                     SteamVR_Actions.frame_trigger,
-                    SteamVR_Actions.frame_touchpad_force};
+                    SteamVR_Actions.frame_touchpad_force,
+                    SteamVR_Actions.focus3_trigger,
+                    SteamVR_Actions.focus3_grip};
             Valve.VR.SteamVR_Input.actionsVector2 = new Valve.VR.SteamVR_Action_Vector2[] {
                     SteamVR_Actions.generic_Axis,
                     SteamVR_Actions.vive_touchpad,
@@ -1932,7 +2150,8 @@ namespace Valve.VR
                     SteamVR_Actions.cosmos_joystick,
                     SteamVR_Actions.picoNeo_thumbstick,
                     SteamVR_Actions.hPReverb_joystick,
-                    SteamVR_Actions.frame_thumbstick};
+                    SteamVR_Actions.frame_thumbstick,
+                    SteamVR_Actions.focus3_joystick};
             Valve.VR.SteamVR_Input.actionsVector3 = new Valve.VR.SteamVR_Action_Vector3[0];
             Valve.VR.SteamVR_Input.actionsSkeleton = new Valve.VR.SteamVR_Action_Skeleton[] {
                     SteamVR_Actions.generic_LeftHand,
@@ -1952,7 +2171,9 @@ namespace Valve.VR
                     SteamVR_Actions.hPReverb_left_hand,
                     SteamVR_Actions.hPReverb_right_hand,
                     SteamVR_Actions.frame_left_hand,
-                    SteamVR_Actions.frame_right_hand};
+                    SteamVR_Actions.frame_right_hand,
+                    SteamVR_Actions.focus3_left_hand,
+                    SteamVR_Actions.focus3_right_hand};
             Valve.VR.SteamVR_Input.actionsNonPoseNonSkeletonIn = new Valve.VR.ISteamVR_Action_In[] {
                     SteamVR_Actions.generic_Strength,
                     SteamVR_Actions.generic_Axis,
@@ -2065,9 +2286,22 @@ namespace Valve.VR
                     SteamVR_Actions.frame_system_click,
                     SteamVR_Actions.frame_bumper_touch,
                     SteamVR_Actions.frame_bumper_click,
-                    SteamVR_Actions.frame_touchpad_force};
+                    SteamVR_Actions.frame_touchpad_force,
+                    SteamVR_Actions.focus3_joystick,
+                    SteamVR_Actions.focus3_joystick_touch,
+                    SteamVR_Actions.focus3_joystick_click,
+                    SteamVR_Actions.focus3_trigger,
+                    SteamVR_Actions.focus3_trigger_touch,
+                    SteamVR_Actions.focus3_trigger_click,
+                    SteamVR_Actions.focus3_grip,
+                    SteamVR_Actions.focus3_grip_touch,
+                    SteamVR_Actions.focus3_grip_click,
+                    SteamVR_Actions.focus3_button_XA,
+                    SteamVR_Actions.focus3_button_YB,
+                    SteamVR_Actions.focus3_menu,
+                    SteamVR_Actions.focus3_thumbrest_touch};
         }
-        
+
         private static void PreInitActions()
         {
             SteamVR_Actions.p_generic_Pose = ((SteamVR_Action_Pose)(SteamVR_Action.Create<SteamVR_Action_Pose>("/actions/Generic/in/Pose")));
@@ -2218,6 +2452,23 @@ namespace Valve.VR
             SteamVR_Actions.p_frame_left_hand = ((SteamVR_Action_Skeleton)(SteamVR_Action.Create<SteamVR_Action_Skeleton>("/actions/Frame/in/left_hand")));
             SteamVR_Actions.p_frame_right_hand = ((SteamVR_Action_Skeleton)(SteamVR_Action.Create<SteamVR_Action_Skeleton>("/actions/Frame/in/right_hand")));
             SteamVR_Actions.p_frame_haptic = ((SteamVR_Action_Vibration)(SteamVR_Action.Create<SteamVR_Action_Vibration>("/actions/Frame/out/haptic")));
+            SteamVR_Actions.p_focus3_joystick = ((SteamVR_Action_Vector2)(SteamVR_Action.Create<SteamVR_Action_Vector2>("/actions/Focus3/in/joystick")));
+            SteamVR_Actions.p_focus3_joystick_touch = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/joystick_touch")));
+            SteamVR_Actions.p_focus3_joystick_click = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/joystick_click")));
+            SteamVR_Actions.p_focus3_trigger = ((SteamVR_Action_Single)(SteamVR_Action.Create<SteamVR_Action_Single>("/actions/Focus3/in/trigger")));
+            SteamVR_Actions.p_focus3_trigger_touch = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/trigger_touch")));
+            SteamVR_Actions.p_focus3_trigger_click = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/trigger_click")));
+            SteamVR_Actions.p_focus3_grip = ((SteamVR_Action_Single)(SteamVR_Action.Create<SteamVR_Action_Single>("/actions/Focus3/in/grip")));
+            SteamVR_Actions.p_focus3_grip_touch = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/grip_touch")));
+            SteamVR_Actions.p_focus3_grip_click = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/grip_click")));
+            SteamVR_Actions.p_focus3_button_XA = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/button_XA")));
+            SteamVR_Actions.p_focus3_button_YB = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/button_YB")));
+            SteamVR_Actions.p_focus3_menu = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/menu")));
+            SteamVR_Actions.p_focus3_thumbrest_touch = ((SteamVR_Action_Boolean)(SteamVR_Action.Create<SteamVR_Action_Boolean>("/actions/Focus3/in/thumbrest_touch")));
+            SteamVR_Actions.p_focus3_left_hand = ((SteamVR_Action_Skeleton)(SteamVR_Action.Create<SteamVR_Action_Skeleton>("/actions/Focus3/in/left_hand")));
+            SteamVR_Actions.p_focus3_right_hand = ((SteamVR_Action_Skeleton)(SteamVR_Action.Create<SteamVR_Action_Skeleton>("/actions/Focus3/in/right_hand")));
+            SteamVR_Actions.p_focus3_pose = ((SteamVR_Action_Pose)(SteamVR_Action.Create<SteamVR_Action_Pose>("/actions/Focus3/in/pose")));
+            SteamVR_Actions.p_focus3_haptic = ((SteamVR_Action_Vibration)(SteamVR_Action.Create<SteamVR_Action_Vibration>("/actions/Focus3/out/haptic")));
         }
     }
 }
