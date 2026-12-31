@@ -740,6 +740,93 @@
       "name": "/actions/Frame/out/haptic",
       "type": "vibration",
       "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/joystick",
+      "type": "vector2",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/joystick_touch",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/joystick_click",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/trigger",
+      "type": "vector1",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/trigger_touch",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/trigger_click",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/grip",
+      "type": "vector1",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/grip_touch",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/grip_click",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/button_XA",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/button_YB",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/menu",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/thumbrest_touch",
+      "type": "boolean",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/left_hand",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/left",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/right_hand",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/right",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/in/pose",
+      "type": "pose",
+      "requirement": "optional"
+    },
+    {
+      "name": "/actions/Focus3/out/haptic",
+      "type": "vibration",
+      "requirement": "optional"
     }
   ],
   "action_sets": [
@@ -777,6 +864,10 @@
     },
     {
       "name": "/actions/Frame",
+      "usage": "single"
+    },
+    {
+      "name": "/actions/Focus3",
       "usage": "single"
     }
   ],
@@ -832,6 +923,10 @@
     {
       "controller_type": "frame_controller",
       "binding_url": "bindings_frame_controller.json"
+    },
+    {
+      "controller_type": "vive_focus3_controller",
+      "binding_url": "bindings_vive_focus3_controller.json"
     }
   ],
   "localization": [
